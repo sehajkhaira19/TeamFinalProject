@@ -58,6 +58,9 @@ TIPS = {
     "heater": "Use the heater only when needed and insulate the room.",
     "geyser": "Use a timer for the geyser and keep the temperature moderate.",
     "iron": "Iron clothes in one batch instead of many times.",
+    "washing": "Run the washing machine with a full load and use cold water.",
+    "microwave": "Avoid opening the microwave door frequently while heating food.",
+    "computer": "Switch off your computer when it is not in use."
 }
 
 # All files are saved in the same folder as this program (not the terminal's folder)
@@ -282,6 +285,9 @@ def add_appliance(appliances):
     if not name:
         print("  Name cannot be empty.")
         return
+    if any(a["name"].lower() == name.lower() for a in appliances):
+            print("This appliance is already added.")
+            return
     watts = ask_number("Power in watts (e.g. AC 1500, Fan 75): ", minimum=1)
     hours = ask_number("Hours used per day (0-24): ", minimum=0, maximum=24)
     qty = ask_number("Quantity: ", minimum=1, integer=True)
@@ -712,7 +718,7 @@ def main():
         elif choice == "15":
             show_score(appliances, readings)
         elif choice == "0":
-            print("Thank you! Save electricity, save money.")
+            print("Thank you for using WattWise AI! Save electricity, save money.")
             break
         else:
             print("Invalid choice. Enter a number from the menu.")

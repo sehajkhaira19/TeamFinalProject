@@ -285,6 +285,9 @@ def add_appliance(appliances):
     if not name:
         print("  Name cannot be empty.")
         return
+    if any(a["name"].lower() == name.lower() for a in appliances):
+            print("This appliance is already added.")
+            return
     watts = ask_number("Power in watts (e.g. AC 1500, Fan 75): ", minimum=1)
     hours = ask_number("Hours used per day (0-24): ", minimum=0, maximum=24)
     qty = ask_number("Quantity: ", minimum=1, integer=True)

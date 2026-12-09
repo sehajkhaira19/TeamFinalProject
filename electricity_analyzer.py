@@ -718,7 +718,7 @@ def main():
         elif choice == "15":
             show_score(appliances, readings)
         elif choice == "0":
-            print("Thank you! Save electricity, save money.")
+            print("Thank you for using WattWise AI! Save electricity, save money.")
             break
         else:
             print("Invalid choice. Enter a number from the menu.")

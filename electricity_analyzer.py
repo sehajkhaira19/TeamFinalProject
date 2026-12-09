@@ -58,7 +58,9 @@ TIPS = {
     "heater": "Use the heater only when needed and insulate the room.",
     "geyser": "Use a timer for the geyser and keep the temperature moderate.",
     "iron": "Iron clothes in one batch instead of many times.",
-    "washing": "Run the washing machine with a full load and use cold water."
+    "washing": "Run the washing machine with a full load and use cold water.",
+    "microwave": "Avoid opening the microwave door frequently while heating food.",
+    "computer": "Switch off your computer when it is not in use."
 }
 
 # All files are saved in the same folder as this program (not the terminal's folder)
